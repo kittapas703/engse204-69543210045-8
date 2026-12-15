@@ -11,7 +11,7 @@ public class work1 {
         for (int i = 0; i < 3; i++) {
             num[i] = sc.nextInt();
         }
-
+        if (num[0] <= 100 && num[1] <= 100 && num[2] <= 100){
         Arrays.sort(num);
         String order = sc.next();
 
@@ -28,6 +28,9 @@ public class work1 {
             if (i < 2) {
                 System.out.print(" ");
             }
+        }
+        } else{
+            System.out.println("Error");
         }
         System.out.println();
         sc.close();
